@@ -22,6 +22,11 @@ Chris King's Arch Linux dotfiles for a Hyprland-based desktop.
 | OSD | SwayOSD |
 | GTK theme | Adwaita-dark / gruvbox-dark-gtk |
 | System monitor | btop |
+| Lisp editor | Emacs (SLY for Common Lisp) |
+| X11 window manager (alternative to Hyprland) | StumpWM |
+| Shell prompt | Starship |
+| Colour themes | wallust (colours from a wallpaper for Kitty, Hyprland, Waybar, SwayNC, Fuzzel, Starship) |
+| Default apps | mimeapps.list (which app opens links and file types) |
 
 ---
 
